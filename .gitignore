@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Large source dataset: download it separately using the link in README.
+data/*.csv
+
+# Generated model artifacts; recreate with the training command.
+*.pkl
+
+# Generated prediction outputs (the evaluation report is kept for submission).
+detection_results.csv

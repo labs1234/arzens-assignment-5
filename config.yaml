@@ -1,0 +1,23 @@
+features:
+  - dur
+  - spkts
+  - dpkts
+  - sbytes
+  - dbytes
+  - rate
+n_estimators: 100
+contamination: 0.1
+random_state: 42
+test_size: 0.2
+thresholds:
+  - -0.5
+  - -0.3
+  - -0.1
+  - 0
+  - 0.1
+  - 0.3
+model_path: isolation_forest_model.pkl
+scaler_path: standard_scaler.pkl
+median_path: feature_medians.pkl
+results_path: detection_results.csv
+plot_path: precision_recall_thresholds.png
